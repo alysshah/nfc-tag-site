@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A Christmas note about the NFC tags, and a few things you can do with them."
+    />
+    <title>Merry Christmas!</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=gift7" />
+  </head>
+  <body>
+    <div class="snow" id="snow" aria-hidden="true"></div>
+
+    <div class="page">
+      <div class="stack">
+        <header class="panel hero">
+          <div class="panel-top">
+            <p class="eyebrow">For you</p>
+            <span class="pixel-star" aria-hidden="true"></span>
+          </div>
+          <canvas
+            class="nfc-disc"
+            id="nfc-disc"
+            width="168"
+            height="168"
+            aria-label="Animated pixel sticker"
+          ></canvas>
+          <h1>Merry Christmas!</h1>
+          <p class="lede">
+            I got you NFC tags. I put this page on one of them, so you could
+            tap it and see what they do!
+          </p>
+        </header>
+
+        <div class="join" aria-hidden="true">
+          <div class="stem"></div>
+          <div class="bridge">
+            <span class="bridge-dot"></span>
+            <span class="pixel-star small"></span>
+            <span class="bridge-dot"></span>
+          </div>
+          <div class="stem"></div>
+        </div>
+
+        <section class="panel" id="what">
+          <h2>NFC tags</h2>
+          <canvas class="pixel-field" data-mode="life" width="360" height="36" aria-label="Animated pixel field. Tap to reshuffle."></canvas>
+          <p>
+            The one on the gift tag opens this page. The rest, in the wrapping
+            paper, are blank. You can write something onto each one and stick
+            it wherever it would be handy.
+          </p>
+        </section>
+
+        <div class="join" aria-hidden="true">
+          <div class="stem"></div>
+          <div class="bridge">
+            <span class="bridge-dot"></span>
+            <span class="pixel-star small"></span>
+            <span class="bridge-dot"></span>
+          </div>
+          <div class="stem"></div>
+        </div>
+
+        <section class="panel" id="tap">
+          <h2>How to tap</h2>
+          <canvas class="pixel-field" data-mode="scan" width="360" height="36" aria-label="Animated scan line. Move across it to steer the scan."></canvas>
+          <ol class="steps">
+            <li>Unlock your phone.</li>
+            <li>Hold the top of the phone against the sticker.</li>
+            <li>Tap the banner that pops up.</li>
+          </ol>
+          <p class="note">
+            If nothing happens, close the camera and try again.
+          </p>
+        </section>
+
+        <div class="join" aria-hidden="true">
+          <div class="stem"></div>
+          <div class="bridge">
+            <span class="bridge-dot"></span>
+            <span class="pixel-star small"></span>
+            <span class="bridge-dot"></span>
+          </div>
+          <div class="stem"></div>
+        </div>
+
+        <section class="panel" id="examples">
+          <h2>Ideas</h2>
+          <canvas class="pixel-field" data-mode="orbit" width="360" height="36" aria-label="Animated orbiting pixels. Move across it to pull them."></canvas>
+          <p class="section-intro">
+            A tag can hold a little routine. Tap it, and a few steps can run
+            for you, right where you left the sticker. The small stuff around
+            the house can start to happen that way. Here are just a few
+            examples:
+          </p>
+          <ul class="examples">
+            <li>
+              <h3>A page</h3>
+              <p>A recipe, a photo album, a website, or a video.</p>
+            </li>
+            <li>
+              <h3>The Wi‑Fi</h3>
+              <p>Guests can tap and join without typing the password.</p>
+            </li>
+            <li>
+              <h3>A call or text</h3>
+              <p>Handy by the phone, if you want one tap to reach someone.</p>
+            </li>
+            <li>
+              <h3>Music</h3>
+              <p>A playlist, a station, or an album.</p>
+            </li>
+            <li>
+              <h3>Directions</h3>
+              <p>Open Maps to a place you go often.</p>
+            </li>
+            <li>
+              <h3>A reminder</h3>
+              <p>The shopping list by the coffee maker, or “keys” by the door.</p>
+            </li>
+            <li>
+              <h3>A Shortcut</h3>
+              <p>Lights, a timer, a note, or whatever you already use on your phone.</p>
+            </li>
+            <li>
+              <h3>Your contact</h3>
+              <p>Hand someone your name and number with a tap.</p>
+            </li>
+          </ul>
+        </section>
+
+        <div class="join" aria-hidden="true">
+          <div class="stem"></div>
+          <div class="bridge">
+            <span class="bridge-dot"></span>
+            <span class="pixel-star small"></span>
+            <span class="bridge-dot"></span>
+          </div>
+          <div class="stem"></div>
+        </div>
+
+        <section class="panel" id="write">
+          <h2>Writing one yourself</h2>
+          <canvas class="pixel-field" data-mode="fall" width="360" height="36" aria-label="Falling pixels. Tap to drop more."></canvas>
+          <p>
+            The blank ones can be rewritten whenever you want. <strong>NFC Tools</strong> is
+            free on the App Store.
+          </p>
+          <ol class="steps">
+            <li>Peel one sticker off the strip.</li>
+            <li>Open <strong>NFC Tools</strong> and tap Write.</li>
+            <li>Tap Add a record, then URL / URI.</li>
+            <li>Paste a web address, including https://.</li>
+            <li>Tap Write, then hold the top of the phone to the sticker.</li>
+            <li>Close the app and tap the sticker to try it.</li>
+          </ol>
+          <p class="note">
+            A web address is the easiest first one.
+          </p>
+        </section>
+
+        <div class="join" aria-hidden="true">
+          <div class="stem"></div>
+          <div class="bridge">
+            <span class="bridge-dot"></span>
+            <span class="pixel-star small"></span>
+            <span class="bridge-dot"></span>
+          </div>
+          <div class="stem"></div>
+        </div>
+
+        <section class="panel" id="tips">
+          <h2>A few notes</h2>
+          <canvas class="pixel-field" data-mode="breathe" width="360" height="36" aria-label="Breathing pixels. Hover to brighten them."></canvas>
+          <ul class="tips">
+            <li>
+              <span class="tip-title">The sticky side has the circles.</span>
+              The plain paper side faces out.
+            </li>
+            <li>
+              <span class="tip-title">Keep them off metal.</span>
+              Laptops, tins, fridge doors, and foil can get in the way. Wood,
+              paper, glass, and plastic are fine.
+            </li>
+            <li>
+              <span class="tip-title">Don’t lock them.</span>
+              Then you can change your mind later.
+            </li>
+            <li>
+              <span class="tip-title">Paper is fine.</span>
+              A sticker still works under a label, a gift tag, or a thin card.
+            </li>
+          </ul>
+        </section>
+
+        <div class="join" aria-hidden="true">
+          <div class="stem"></div>
+          <div class="bridge">
+            <span class="bridge-dot"></span>
+            <span class="pixel-star small"></span>
+            <span class="bridge-dot"></span>
+          </div>
+          <div class="stem"></div>
+        </div>
+
+        <section class="panel closing">
+          <canvas
+            class="pixel-tree"
+            id="pixel-tree"
+            width="168"
+            height="192"
+            aria-label="Animated pixel Christmas tree"
+          ></canvas>
+          <h2>The rest of the tags are yours!</h2>
+          <p class="signoff">Merry Christmas!</p>
+        </section>
+      </div>
+    </div>
+    <script src="script.js?v=gift7"></script>
+  </body>
+</html>
